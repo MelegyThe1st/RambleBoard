@@ -1,0 +1,488 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		7FA1895EC95E6295D94034D1 /* AppConfig.swift */ = {isa = PBXBuildFile; fileRef = 581A92C2CBA6BB436BF7D281 /* AppConfig.swift */; };
+		31DB8C0C0792CCFB5ADC74BB /* RambleModels.swift */ = {isa = PBXBuildFile; fileRef = BF2B43CC95A24F4501D1324F /* RambleModels.swift */; };
+		691B8F7135C03E0B663300D5 /* DarwinNotificationBridge.swift */ = {isa = PBXBuildFile; fileRef = B6B7A3E5B4B6C261195D37FC /* DarwinNotificationBridge.swift */; };
+		C2D882A29EE2BFDF0057A8BC /* SharedStore.swift */ = {isa = PBXBuildFile; fileRef = A162EE790F430E19E82C4492 /* SharedStore.swift */; };
+		2DA646E940F01167C0C6BD6E /* GeminiRamblerClient.swift */ = {isa = PBXBuildFile; fileRef = 8A3F993EC1C81EA2CE5A41EC /* GeminiRamblerClient.swift */; };
+		B1AB89FDD41B10F2471489E5 /* RambleBoardApp.swift */ = {isa = PBXBuildFile; fileRef = F66FA984E9D2B660CD3CF408 /* RambleBoardApp.swift */; };
+		448E07E234BC8D62D874F1B9 /* AudioSessionManager.swift */ = {isa = PBXBuildFile; fileRef = B43D7675942382F684A5C908 /* AudioSessionManager.swift */; };
+		B2E777A29DE18F9CFC8BC278 /* RambleCoordinator.swift */ = {isa = PBXBuildFile; fileRef = 6CB231AE9BBE0871EDF767A8 /* RambleCoordinator.swift */; };
+		2D3C5627D762E9A4708A147F /* RambleShortcuts.swift */ = {isa = PBXBuildFile; fileRef = D4115E8773C11F33C7F5CFC6 /* RambleShortcuts.swift */; };
+		11A8D6EA1B13540DDF511D7B /* ContentView.swift */ = {isa = PBXBuildFile; fileRef = 4F4AAAE8D3C0EB938FF5D542 /* ContentView.swift */; };
+		247CC396C942BBB91A48C358 /* HomeView.swift */ = {isa = PBXBuildFile; fileRef = 12294E67300AB5EF1CDB3120 /* HomeView.swift */; };
+		9E14FB038B79BAFD01BE8F4E /* QuickRecordSheet.swift */ = {isa = PBXBuildFile; fileRef = 51EEE2BF503C49F91391E089 /* QuickRecordSheet.swift */; };
+		5389EB12AF9CE98CC4E0F268 /* HistoryView.swift */ = {isa = PBXBuildFile; fileRef = B6642D53B145A10C7F01504C /* HistoryView.swift */; };
+		BC1AD450DB9E28AF66C4841D /* SettingsView.swift */ = {isa = PBXBuildFile; fileRef = 882C0A1673129BF9AB7464B9 /* SettingsView.swift */; };
+		BF15053664C54D599CB45D0C /* Assets.xcassets */ = {isa = PBXBuildFile; fileRef = 494DBE30E7426880415B2B02 /* Assets.xcassets */; };
+		CAECBFAE834BD426C647C4E9 /* AppConfig.swift */ = {isa = PBXBuildFile; fileRef = 581A92C2CBA6BB436BF7D281 /* AppConfig.swift */; };
+		FDD52EC74F1CB985F85E6D02 /* RambleModels.swift */ = {isa = PBXBuildFile; fileRef = BF2B43CC95A24F4501D1324F /* RambleModels.swift */; };
+		E0172BA979A0D1D42C912365 /* DarwinNotificationBridge.swift */ = {isa = PBXBuildFile; fileRef = B6B7A3E5B4B6C261195D37FC /* DarwinNotificationBridge.swift */; };
+		AD02AEFDAC698C59262C033C /* SharedStore.swift */ = {isa = PBXBuildFile; fileRef = A162EE790F430E19E82C4492 /* SharedStore.swift */; };
+		BF8610DA88705B409B21919E /* GeminiRamblerClient.swift */ = {isa = PBXBuildFile; fileRef = 8A3F993EC1C81EA2CE5A41EC /* GeminiRamblerClient.swift */; };
+		712C744D5C5186F07BBCCAF3 /* KeyboardViewController.swift */ = {isa = PBXBuildFile; fileRef = 376A125EB08EFAA2C1F5A5E9 /* KeyboardViewController.swift */; };
+		4593820E359AFCF34A3D3748 /* KeyboardViewModel.swift */ = {isa = PBXBuildFile; fileRef = BD571F996E3905F09E606B82 /* KeyboardViewModel.swift */; };
+		5172682E5BAD034457B2E17E /* KeyboardLayout.swift */ = {isa = PBXBuildFile; fileRef = 87BBE72776DDDF943E946E01 /* KeyboardLayout.swift */; };
+		187CC3EB4661927CCE420ED3 /* KeyboardRootView.swift */ = {isa = PBXBuildFile; fileRef = A83A869449E79DEB220F391B /* KeyboardRootView.swift */; };
+		02F847AE6145AAD5EB72733D /* RamblerToolbarView.swift */ = {isa = PBXBuildFile; fileRef = F642423FE31616781D1DD54E /* RamblerToolbarView.swift */; };
+		A4B1389AB017001F3D100A08 /* RamblerRecordingOverlay.swift */ = {isa = PBXBuildFile; fileRef = 5553B491B5DB0BE6A1A66F4F /* RamblerRecordingOverlay.swift */; };
+		9BDA23A13F544DD1DE2C6119 /* QwertyGridView.swift */ = {isa = PBXBuildFile; fileRef = AC5523568D700A3DF915205C /* QwertyGridView.swift */; };
+		8EE338A34BE8DC2912FF67FB /* RambleBoardKeyboard.appex */ = {isa = PBXBuildFile; fileRef = A61C8A42C2CC62E929A1EEDC /* RambleBoardKeyboard.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		DE9A9E4C0479DD1E2CE4D83D /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = AD7C584F57FCD2CB8AF8ACA7 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 0250D088B166446A1E4833D3;
+			remoteInfo = RambleBoardKeyboard;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		354DE1AFDDAA7FBB961D5290 /* Embed App Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				8EE338A34BE8DC2912FF67FB /* RambleBoardKeyboard.appex in Embed App Extensions */,
+			);
+			name = "Embed App Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		64BD2A685A49DE8561381F7E /* Config.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = "Config.xcconfig"; sourceTree = "<group>"; };
+		581A92C2CBA6BB436BF7D281 /* AppConfig.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "AppConfig.swift"; sourceTree = "<group>"; };
+		BF2B43CC95A24F4501D1324F /* RambleModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "RambleModels.swift"; sourceTree = "<group>"; };
+		B6B7A3E5B4B6C261195D37FC /* DarwinNotificationBridge.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "DarwinNotificationBridge.swift"; sourceTree = "<group>"; };
+		A162EE790F430E19E82C4492 /* SharedStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "SharedStore.swift"; sourceTree = "<group>"; };
+		8A3F993EC1C81EA2CE5A41EC /* GeminiRamblerClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "GeminiRamblerClient.swift"; sourceTree = "<group>"; };
+		F66FA984E9D2B660CD3CF408 /* RambleBoardApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "RambleBoardApp.swift"; sourceTree = "<group>"; };
+		B43D7675942382F684A5C908 /* AudioSessionManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "AudioSessionManager.swift"; sourceTree = "<group>"; };
+		6CB231AE9BBE0871EDF767A8 /* RambleCoordinator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "RambleCoordinator.swift"; sourceTree = "<group>"; };
+		D4115E8773C11F33C7F5CFC6 /* RambleShortcuts.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "RambleShortcuts.swift"; sourceTree = "<group>"; };
+		4F4AAAE8D3C0EB938FF5D542 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "ContentView.swift"; sourceTree = "<group>"; };
+		12294E67300AB5EF1CDB3120 /* HomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "HomeView.swift"; sourceTree = "<group>"; };
+		51EEE2BF503C49F91391E089 /* QuickRecordSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "QuickRecordSheet.swift"; sourceTree = "<group>"; };
+		B6642D53B145A10C7F01504C /* HistoryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "HistoryView.swift"; sourceTree = "<group>"; };
+		882C0A1673129BF9AB7464B9 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "SettingsView.swift"; sourceTree = "<group>"; };
+		376A125EB08EFAA2C1F5A5E9 /* KeyboardViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "KeyboardViewController.swift"; sourceTree = "<group>"; };
+		BD571F996E3905F09E606B82 /* KeyboardViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "KeyboardViewModel.swift"; sourceTree = "<group>"; };
+		87BBE72776DDDF943E946E01 /* KeyboardLayout.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "KeyboardLayout.swift"; sourceTree = "<group>"; };
+		A83A869449E79DEB220F391B /* KeyboardRootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "KeyboardRootView.swift"; sourceTree = "<group>"; };
+		F642423FE31616781D1DD54E /* RamblerToolbarView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "RamblerToolbarView.swift"; sourceTree = "<group>"; };
+		5553B491B5DB0BE6A1A66F4F /* RamblerRecordingOverlay.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "RamblerRecordingOverlay.swift"; sourceTree = "<group>"; };
+		AC5523568D700A3DF915205C /* QwertyGridView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "QwertyGridView.swift"; sourceTree = "<group>"; };
+		066044685EE065143A38BE7D /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = "Info.plist"; sourceTree = "<group>"; };
+		8B02E3ED8793413662F2E196 /* RambleBoard.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = "RambleBoard.entitlements"; sourceTree = "<group>"; };
+		494DBE30E7426880415B2B02 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Assets.xcassets"; sourceTree = "<group>"; };
+		FA941577E5848CB109EFD9F3 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = "Info.plist"; sourceTree = "<group>"; };
+		8D9D264B40E58908B8406FCC /* RambleBoardKeyboard.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = "RambleBoardKeyboard.entitlements"; sourceTree = "<group>"; };
+		9D7068C7ACCF4419BE570C38 /* RambleBoard.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = RambleBoard.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		A61C8A42C2CC62E929A1EEDC /* RambleBoardKeyboard.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = RambleBoardKeyboard.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		F001BC2AF9EB5498B3360756 /* Frameworks (RambleBoard) */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		3355F9DDF4C213E17EBE00C3 /* Frameworks (RambleBoardKeyboard) */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		ADCF10F76EBF2A74473E9DC4 /*  */ = {
+			isa = PBXGroup;
+			children = (
+				64BD2A685A49DE8561381F7E /* Config.xcconfig */,
+				44C7E229889FE9D1BB841A79 /* Shared */,
+				E5489BB8838AC15E9B7D6BE7 /* RambleBoard */,
+				5EA61FD3EDC812DDD63D19EE /* RambleBoardKeyboard */,
+				5151B46607EBC8890D8DFCC2 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		5151B46607EBC8890D8DFCC2 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				9D7068C7ACCF4419BE570C38 /* RambleBoard.app */,
+				A61C8A42C2CC62E929A1EEDC /* RambleBoardKeyboard.appex */,
+			);
+			name = "Products";
+			sourceTree = "<group>";
+		};
+		44C7E229889FE9D1BB841A79 /* Shared */ = {
+			isa = PBXGroup;
+			children = (
+				581A92C2CBA6BB436BF7D281 /* AppConfig.swift */,
+				BF2B43CC95A24F4501D1324F /* RambleModels.swift */,
+				B6B7A3E5B4B6C261195D37FC /* DarwinNotificationBridge.swift */,
+				A162EE790F430E19E82C4492 /* SharedStore.swift */,
+				8A3F993EC1C81EA2CE5A41EC /* GeminiRamblerClient.swift */,
+			);
+			path = "Shared";
+			sourceTree = "<group>";
+		};
+		E5489BB8838AC15E9B7D6BE7 /* RambleBoard */ = {
+			isa = PBXGroup;
+			children = (
+				F66FA984E9D2B660CD3CF408 /* RambleBoardApp.swift */,
+				B43D7675942382F684A5C908 /* AudioSessionManager.swift */,
+				6CB231AE9BBE0871EDF767A8 /* RambleCoordinator.swift */,
+				D4115E8773C11F33C7F5CFC6 /* RambleShortcuts.swift */,
+				F6AAAC44442F4574A629D908 /* Views */,
+				494DBE30E7426880415B2B02 /* Assets.xcassets */,
+				066044685EE065143A38BE7D /* Info.plist */,
+				8B02E3ED8793413662F2E196 /* RambleBoard.entitlements */,
+			);
+			path = "RambleBoard";
+			sourceTree = "<group>";
+		};
+		F6AAAC44442F4574A629D908 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				4F4AAAE8D3C0EB938FF5D542 /* ContentView.swift */,
+				12294E67300AB5EF1CDB3120 /* HomeView.swift */,
+				51EEE2BF503C49F91391E089 /* QuickRecordSheet.swift */,
+				B6642D53B145A10C7F01504C /* HistoryView.swift */,
+				882C0A1673129BF9AB7464B9 /* SettingsView.swift */,
+			);
+			path = "Views";
+			sourceTree = "<group>";
+		};
+		5EA61FD3EDC812DDD63D19EE /* RambleBoardKeyboard */ = {
+			isa = PBXGroup;
+			children = (
+				376A125EB08EFAA2C1F5A5E9 /* KeyboardViewController.swift */,
+				BD571F996E3905F09E606B82 /* KeyboardViewModel.swift */,
+				87BBE72776DDDF943E946E01 /* KeyboardLayout.swift */,
+				BAB84618FA4FAFEACFA80BEA /* Views */,
+				FA941577E5848CB109EFD9F3 /* Info.plist */,
+				8D9D264B40E58908B8406FCC /* RambleBoardKeyboard.entitlements */,
+			);
+			path = "RambleBoardKeyboard";
+			sourceTree = "<group>";
+		};
+		BAB84618FA4FAFEACFA80BEA /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				A83A869449E79DEB220F391B /* KeyboardRootView.swift */,
+				F642423FE31616781D1DD54E /* RamblerToolbarView.swift */,
+				5553B491B5DB0BE6A1A66F4F /* RamblerRecordingOverlay.swift */,
+				AC5523568D700A3DF915205C /* QwertyGridView.swift */,
+			);
+			path = "Views";
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		93A7AF26EE788FE723D64FA9 /* RambleBoard */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 23746EFE221170E24101FE05 /* Build configuration list for PBXNativeTarget "RambleBoard" */;
+			buildPhases = (
+				8682261519D15BD64A9E5D31 /* Sources */,
+				F001BC2AF9EB5498B3360756 /* Frameworks */,
+				E28FAD8F60ECDED9B4AD087A /* Resources */,
+				354DE1AFDDAA7FBB961D5290 /* Embed App Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				6359884361A6838F68F63AB9 /* PBXTargetDependency */,
+			);
+			name = RambleBoard;
+			productName = RambleBoard;
+			productReference = 9D7068C7ACCF4419BE570C38 /* RambleBoard.app */;
+			productType = "com.apple.product-type.application";
+		};
+		0250D088B166446A1E4833D3 /* RambleBoardKeyboard */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 545CC144E330E79184701390 /* Build configuration list for PBXNativeTarget "RambleBoardKeyboard" */;
+			buildPhases = (
+				1354BA372DBE8B8AD46CFAE6 /* Sources */,
+				3355F9DDF4C213E17EBE00C3 /* Frameworks */,
+				B97E5F390B4166A2F7342444 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = RambleBoardKeyboard;
+			productName = RambleBoardKeyboard;
+			productReference = A61C8A42C2CC62E929A1EEDC /* RambleBoardKeyboard.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		AD7C584F57FCD2CB8AF8ACA7 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					93A7AF26EE788FE723D64FA9 = {
+						CreatedOnToolsVersion = 16.0;
+					};
+					0250D088B166446A1E4833D3 = {
+						CreatedOnToolsVersion = 16.0;
+					};
+				};
+			};
+			buildConfigurationList = 3D29D9F3A882C4202964FB56 /* Build configuration list for PBXProject "RambleBoard" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = ADCF10F76EBF2A74473E9DC4;
+			productRefGroup = 5151B46607EBC8890D8DFCC2 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				93A7AF26EE788FE723D64FA9 /* RambleBoard */,
+				0250D088B166446A1E4833D3 /* RambleBoardKeyboard */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		E28FAD8F60ECDED9B4AD087A /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				BF15053664C54D599CB45D0C /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B97E5F390B4166A2F7342444 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		8682261519D15BD64A9E5D31 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				7FA1895EC95E6295D94034D1,
+				31DB8C0C0792CCFB5ADC74BB,
+				691B8F7135C03E0B663300D5,
+				C2D882A29EE2BFDF0057A8BC,
+				2DA646E940F01167C0C6BD6E,
+				B1AB89FDD41B10F2471489E5,
+				448E07E234BC8D62D874F1B9,
+				B2E777A29DE18F9CFC8BC278,
+				2D3C5627D762E9A4708A147F,
+				11A8D6EA1B13540DDF511D7B,
+				247CC396C942BBB91A48C358,
+				9E14FB038B79BAFD01BE8F4E,
+				5389EB12AF9CE98CC4E0F268,
+				BC1AD450DB9E28AF66C4841D,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		1354BA372DBE8B8AD46CFAE6 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				CAECBFAE834BD426C647C4E9,
+				FDD52EC74F1CB985F85E6D02,
+				E0172BA979A0D1D42C912365,
+				AD02AEFDAC698C59262C033C,
+				BF8610DA88705B409B21919E,
+				712C744D5C5186F07BBCCAF3,
+				4593820E359AFCF34A3D3748,
+				5172682E5BAD034457B2E17E,
+				187CC3EB4661927CCE420ED3,
+				02F847AE6145AAD5EB72733D,
+				A4B1389AB017001F3D100A08,
+				9BDA23A13F544DD1DE2C6119,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		6359884361A6838F68F63AB9 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 0250D088B166446A1E4833D3 /* RambleBoardKeyboard */;
+			targetProxy = DE9A9E4C0479DD1E2CE4D83D /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		855D4B0C75ECD556474FD8F5 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 64BD2A685A49DE8561381F7E /* Config.xcconfig */;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CODE_SIGN_STYLE = Automatic;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		4E74312DBBD620AE1CB5D771 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 64BD2A685A49DE8561381F7E /* Config.xcconfig */;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CODE_SIGN_STYLE = Automatic;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_VERSION = 5.0;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		967DE5DAE8F9C3546488D3FD /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 64BD2A685A49DE8561381F7E /* Config.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = "RambleBoard/RambleBoard.entitlements";
+				CODE_SIGN_STYLE = Automatic;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = "RambleBoard/Info.plist";
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				PRODUCT_BUNDLE_IDENTIFIER = "$(BUNDLE_ID_PREFIX).rambleboard";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		70A5F3AAC43D0790B57ED51A /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 64BD2A685A49DE8561381F7E /* Config.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = "RambleBoard/RambleBoard.entitlements";
+				CODE_SIGN_STYLE = Automatic;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = "RambleBoard/Info.plist";
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				PRODUCT_BUNDLE_IDENTIFIER = "$(BUNDLE_ID_PREFIX).rambleboard";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		23BBC9381A2125D438F9CBBC /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 64BD2A685A49DE8561381F7E /* Config.xcconfig */;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CODE_SIGN_ENTITLEMENTS = "RambleBoardKeyboard/RambleBoardKeyboard.entitlements";
+				CODE_SIGN_STYLE = Automatic;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = "RambleBoardKeyboard/Info.plist";
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @executable_path/../../Frameworks";
+				PRODUCT_BUNDLE_IDENTIFIER = "$(BUNDLE_ID_PREFIX).rambleboard.keyboard";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		9EFA30F4862F17D5FC362C0C /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 64BD2A685A49DE8561381F7E /* Config.xcconfig */;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CODE_SIGN_ENTITLEMENTS = "RambleBoardKeyboard/RambleBoardKeyboard.entitlements";
+				CODE_SIGN_STYLE = Automatic;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = "RambleBoardKeyboard/Info.plist";
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @executable_path/../../Frameworks";
+				PRODUCT_BUNDLE_IDENTIFIER = "$(BUNDLE_ID_PREFIX).rambleboard.keyboard";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		3D29D9F3A882C4202964FB56 /* Build configuration list for PBXProject "RambleBoard" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				855D4B0C75ECD556474FD8F5 /* Debug */,
+				4E74312DBBD620AE1CB5D771 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		23746EFE221170E24101FE05 /* Build configuration list for PBXNativeTarget "RambleBoard" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				967DE5DAE8F9C3546488D3FD /* Debug */,
+				70A5F3AAC43D0790B57ED51A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		545CC144E330E79184701390 /* Build configuration list for PBXNativeTarget "RambleBoardKeyboard" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				23BBC9381A2125D438F9CBBC /* Debug */,
+				9EFA30F4862F17D5FC362C0C /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+	};
+	rootObject = AD7C584F57FCD2CB8AF8ACA7 /* Project object */;
+}

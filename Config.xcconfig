@@ -1,0 +1,16 @@
+// RambleBoard Build Configuration
+// ---------------------------------------------------------------------------
+// Change ONLY these values to match your Apple Developer account / Apple ID:
+//
+// 1. BUNDLE_ID_PREFIX: Use a reverse-domain unique to you (e.g. com.yourname)
+// 2. APP_GROUP_ID:     Must start with "group." and match your bundle ID
+// 3. DEVELOPMENT_TEAM: Optional here — you can also pick your Team in Xcode
+//                      under Signing & Capabilities for both targets.
+// ---------------------------------------------------------------------------
+
+BUNDLE_ID_PREFIX = com.rambleboard
+APP_GROUP_ID = group.$(BUNDLE_ID_PREFIX).rambleboard
+IPHONEOS_DEPLOYMENT_TARGET = 17.0
+MARKETING_VERSION = 1.0.0
+CURRENT_PROJECT_VERSION = 1
+SWIFT_VERSION = 5.0
